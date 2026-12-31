@@ -76,3 +76,8 @@ Di Expo Go aplikasi hanya berjalan selama `npm start` aktif.
 | `tests` | Tes untuk `src/lib` dan `src/db` |
 
 Folder `android/` dibuat otomatis oleh `expo prebuild`; jangan diubah langsung.
+
+## Lisensi
+
+Kode berlisensi [MIT](LICENSE). Ikon dan gambar di folder `assets` tidak termasuk; lihat
+[assets/LICENSE.md](assets/LICENSE.md).
