@@ -9,7 +9,7 @@ const FOOD = 1;
 const TRANSPORT = 2;
 const SALARY = 13;
 
-test('proyeksi mengikuti contoh PRD: sewa tidak ikut digandakan', () => {
+test('proyeksi: biaya tetap seperti sewa tidak ikut digandakan', () => {
   const result = analyze(
     [tx('2027-01-01', 800_000, RENT), tx('2027-01-05', 500_000, FOOD)],
     monthPeriod('2027-01', '2027-01-10'),

@@ -1,6 +1,7 @@
 # Spending Board
 
-Aplikasi catatan keuangan pribadi untuk Android dan iPhone, dibuat dari [PRD.md](PRD.md).
+Aplikasi catatan keuangan pribadi untuk Android dan iPhone. Catat pemasukan dan pengeluaran,
+lihat kalender dan statistik, pasang anggaran, lalu unduh laporan bulanan dalam PDF.
 Tanpa akun, tanpa server, semua data tersimpan di ponsel.
 
 ## Menjalankan
