@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Spending Board",
+    "slug": "spendingboard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.spendingboard.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0E786F",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.spendingboard.app",
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-sharing",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#0E786F"
+        }
+      ],
+      "expo-font",
+      "./plugins/withAndroidBuildSettings",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0E786F",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 128
+        }
+      ]
+    ],
+    "scheme": "spendingboard"
+  }
+}

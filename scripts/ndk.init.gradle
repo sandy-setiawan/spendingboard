@@ -1,0 +1,5 @@
+// Memakai NDK yang sudah terpasang bila diminta, agar tidak mengunduh ~2 GB lagi.
+def ndk = System.getenv('SPENDINGBOARD_NDK')
+if (ndk) {
+  gradle.beforeProject { p -> if (p == p.rootProject) { p.ext.ndkVersion = ndk } }
+}
